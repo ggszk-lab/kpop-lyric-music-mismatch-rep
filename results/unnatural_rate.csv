@@ -1,0 +1,19 @@
+﻿song_id,title_ko,title_en,era,position,woozi_role,total_breaks,unnatural_breaks,natural_breaks,unnatural_rate
+1,아낀다,Adore U,early,title,lyrics_compose,79,11,68,0.1392
+2,만세,Mansae,early,title,lyrics_compose,42,0,42,0.0
+3,예쁘다,Pretty U,early,title,lyrics_compose_arrange,92,23,69,0.25
+4,떠내려가,Drift Away,early,coupling,lyrics_compose,88,5,83,0.0568
+5,SIMPLE,SIMPLE,early,coupling,lyrics_compose,20,0,20,0.0
+6,입버릇,Habit,early,coupling,lyrics_compose,54,19,35,0.3519
+7,박수,CLAP,mid,title,lyrics_compose,32,3,29,0.0938
+8,고맙다,THANKS,mid,title,lyrics_compose,58,4,54,0.069
+9,어쩌나,Oh My!,mid,title,lyrics_compose,43,10,33,0.2326
+10,포옹,Hug,mid,coupling,lyrics_compose,39,6,33,0.1538
+11,Flower,Flower,mid,coupling,lyrics,50,2,48,0.04
+12,바람개비,Pinwheel,mid,coupling,lyrics_compose,42,3,39,0.0714
+13,청바지,CBZ（Prime time）,late,title,lyrics_compose,72,5,67,0.0694
+14,동갑내기,96ers,late,title,lyrics,47,5,42,0.1064
+15,어젯밤,Last night,late,title,lyrics_compose,84,16,68,0.1905
+16,그리워하는 것까지,I can't run away,late,coupling,lyrics_compose,67,15,52,0.2239
+17,99.9%,99.9%,late,coupling,lyrics_compose,61,19,42,0.3115
+18,우연,Coincidence,late,coupling,lyrics_compose_arrange,32,13,19,0.4062

@@ -1,0 +1,19 @@
+song_id,title_ko,title_en,album,release_year,era,position,woozi_role,co_lyricists,song_duration_sec
+1,아낀다,Adore U,17 CARAT,2015,early,title,lyrics_compose,"계범주, 에스쿱스, 버논",186.650
+2,만세,Mansae,BOYS BE,2015,early,title,lyrics_compose,"계범주, 에스쿱스, 전원우, 버논, 민규",186.875
+3,예쁘다,Pretty U,First 'LOVE&LETTER',2016,early,title,lyrics_compose_arrange,"계범주, 에스쿱스, 버논, 부승관",207.308
+4,떠내려가,Drift Away,First 'LOVE&LETTER',2016,early,coupling,lyrics_compose,"에스쿱스, 호시, 민규, 부승관",189.243
+5,SIMPLE,SIMPLE,Love&Letter Repackage Album,2016,early,coupling,lyrics_compose,,220.021
+6,입버릇,Habit,Al1,2017,early,coupling,lyrics_compose,,253.201
+7,박수,CLAP,"TEEN, AGE",2017,mid,title,lyrics_compose,"BUMZU, 호시, 민규, 도겸, 부승관, 윤정한",167.797
+8,고맙다,THANKS,DIRECTOR'S CUT,2018,mid,title,lyrics_compose,"BUMZU, 호시",213.072
+9,어쩌나,Oh My!,YOU MAKE MY DAY,2018,mid,title,lyrics_compose,"BUMZU, 에스쿱스, 버논",195.004
+10,포옹,Hug,YOU MADE MY DAWN,2019,mid,coupling,lyrics_compose,,159.110
+11,Flower,Flower,"TEEN, AGE",2017,mid,coupling,lyrics,"BUMZU, 에스쿱스, 전원우, 디노, 부승관, 디에잇, 윤정한 ",207.381
+12,바람개비,Pinwheel,"TEEN, AGE",2017,mid,coupling,lyrics_compose,,219.029
+13,청바지,CBZ（Prime time）,TELEPARTY,2025,late,title,lyrics_compose,"BUMZU, 호시, 도겸, 부승관",153.013
+14,동갑내기,96ers,BEAM,2025,late,title,lyrics,"BUMZU, 호시",165.027
+15,어젯밤,Last night,THIS MAN',2024,late,title,lyrics_compose,BUMZU,176.960
+16,그리워하는 것까지,I can't run away,Attacca,2021,late,coupling,lyrics_compose,"BUMZU, 에스쿱스, 전원우, 버논, 민규",210.680
+17,99.9%,99.9%,HAPPY BURSTDAY,2025,late,coupling,lyrics_compose,,185.307
+18,우연,Coincidence,HAPPY BURSTDAY,2025,late,coupling,lyrics_compose_arrange,,163.107

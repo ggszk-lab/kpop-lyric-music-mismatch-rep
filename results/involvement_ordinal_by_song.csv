@@ -1,0 +1,19 @@
+song_id,title_en,woozi_role,level,level_label,n_within_eojeol,n_all_breaks,rate_within_eojeol,mean_silence_sec
+1,Adore U,lyrics_compose,2,L+M,11,79,0.13924050632911392,0.24554545454545454
+2,Mansae,lyrics_compose,2,L+M,0,42,0.0,0.0
+3,Pretty U,lyrics_compose_arrange,3,L+M+A,23,92,0.25,0.1990869565217391
+4,Drift Away,lyrics_compose,2,L+M,5,88,0.056818181818181816,0.12279999999999999
+5,SIMPLE,lyrics_compose,2,L+M,0,20,0.0,0.0
+6,Habit,lyrics_compose,2,L+M,19,54,0.35185185185185186,0.31126315789473685
+7,CLAP,lyrics_compose,2,L+M,3,32,0.09375,0.10866666666666665
+8,THANKS,lyrics_compose,2,L+M,4,58,0.06896551724137931,0.209
+9,Oh My!,lyrics_compose,2,L+M,10,43,0.23255813953488372,0.1588
+10,Hug,lyrics_compose,2,L+M,6,39,0.15384615384615385,0.2568333333333333
+11,Flower,lyrics,1,L,2,50,0.04,0.187
+12,Pinwheel,lyrics_compose,2,L+M,3,42,0.07142857142857142,0.10833333333333334
+13,CBZ（Prime time）,lyrics_compose,2,L+M,5,72,0.06944444444444445,0.168
+14,96ers,lyrics,1,L,5,47,0.10638297872340426,0.2378
+15,Last night,lyrics_compose,2,L+M,16,84,0.19047619047619047,0.1665625
+16,I can't run away,lyrics_compose,2,L+M,15,67,0.22388059701492538,0.3924
+17,99.9%,lyrics_compose,2,L+M,19,61,0.3114754098360656,0.27668421052631575
+18,Coincidence,lyrics_compose_arrange,3,L+M+A,13,32,0.40625,0.997
