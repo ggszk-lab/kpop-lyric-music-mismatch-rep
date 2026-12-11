@@ -19,6 +19,7 @@ code/
   07_involvement_ordinal.py   association with WOOZI's involvement, Figure 3
   09_revision_baselines.py    position test, baselines, auxiliary statistics
   08_example_figure.py        Figure 2 (code only: needs audio and lyrics)
+  romanize_ko.py              romanization of Korean labels (used by 08)
   preprocessing/
     01_vocal_extraction.ipynb      Demucs vocal separation (Colab)
     02_morphological_analysis.ipynb MeCab-ko via KoNLPy (Colab; input is lyric text)

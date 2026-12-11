@@ -14,6 +14,9 @@ Non-public inputs (paths as expected by the script):
   - data/private/breaks_with_lyrics.csv  breaks.csv plus lyrics_before,
     lyrics_after and full_word columns
   - data/private/morphological_results.csv  analyzer output per eojeol
+Korean labels in the figure are romanized with romanize_ko.py (Revised
+Romanization, syllable by syllable) and the song is given by its official
+English title, as in the paper.
 Output: figures/fig07_example_song18.png, results/example_song18_breaks.md
 
 Usage: python code/08_example_figure.py [--song 18] [--t0 0] [--t1 20] [--zoom 3.4 6.8]
@@ -31,11 +34,13 @@ import numpy as np
 import pandas as pd
 import soundfile as sf
 
+from romanize_ko import romanize
+
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 BREAKS_CSV = ROOT / "data/private/breaks_with_lyrics.csv"
 MORPH_CSV = ROOT / "data/private/morphological_results.csv"
 VOCALS = {18: ROOT / "data/private/24_우연_vocals.wav"}
-SONG_TITLE = {18: "우연 (Coincidence), song 18"}
+SONG_TITLE = {18: "Coincidence (song 18)"}
 FIG_DIR = ROOT / "figures"
 OUT_REPORT = ROOT / "results/example_song18_breaks.md"
 
@@ -116,7 +121,7 @@ def main():
         s, e = r.t_start, r.t_start + r.silence_duration_ms
         ax_w.axvspan(s, e, color=RED, alpha=0.22, lw=0)
         ax_d.axvspan(s, e, color=RED, alpha=0.22, lw=0)
-        label = f"{r.lyrics_before}|{r.lyrics_after}"
+        label = romanize(f"{r.lyrics_before}|{r.lyrics_after}")
         sub = "within-m." if r.morpheme_break_type == "within" else "between-m."
         ytxt = ymax * (1.15, 1.7, 2.25, 1.15, 2.25)[i % 5]  # 隣り合うラベルが重ならない段組み
         ax_w.annotate(f"{label}\n{r.silence_duration_ms * 1000:.0f} ms, {sub}",
@@ -160,14 +165,14 @@ def main():
     s, e = first.t_start, first.t_start + first.silence_duration_ms
     for x in (s, e):
         ax_z.axvline(x, color="white", linestyle="--", linewidth=0.9)
-    ax_z.annotate(f"{first.lyrics_before} |", xy=(s, 4500), xytext=(s - 0.05, 4500), ha="right", va="center",
+    ax_z.annotate(romanize(f"{first.lyrics_before} |"), xy=(s, 4500), xytext=(s - 0.05, 4500), ha="right", va="center",
                   color="white", fontsize=8)
-    ax_z.annotate(f"| {first.lyrics_after}", xy=(e, 4500), xytext=(e + 0.05, 4500), ha="left", va="center",
+    ax_z.annotate(romanize(f"| {first.lyrics_after}"), xy=(e, 4500), xytext=(e + 0.05, 4500), ha="left", va="center",
                   color="white", fontsize=8)
     ax_z.text((s + e) / 2, 2500, f"silence {first.silence_duration_ms:.2f} s\n{mmss(s)}–{mmss(e)}",
               ha="center", va="center", color="white", fontsize=8)
-    ax_z.set_title(f"(c) Zoom: {first.full_word} → {first.lyrics_before}|{first.lyrics_after} "
-                   f"[{first.morph}]", loc="left", fontsize=10)
+    ax_z.set_title(romanize(f"(c) Zoom: {first.full_word} → {first.lyrics_before}|{first.lyrics_after} "
+                            f"[{first.morph}]"), loc="left", fontsize=10)
 
     FIG_DIR.mkdir(parents=True, exist_ok=True)
     out = FIG_DIR / f"fig07_example_song{args.song}.png"
